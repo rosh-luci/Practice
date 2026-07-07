@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Forgot Password</title>
+    <link rel="stylesheet" href="forgot.css">
+</head>
+<body>
+<div class="container">
+    <div class="left">
+        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1200"
+             alt="Hospital">
+    </div>
+    <div class="right">
+        <div class="forgot-card">
+            <h1>Forgot Password</h1>
+            <p>Enter your username to retrieve your password</p>
+            <input
+                type="text"
+                id="forgotUser"
+                placeholder="Enter Username">
+            <button onclick="forgotPassword()">
+                Get Password
+            </button>
+            <p id="result"></p>
+            <div class="links">
+                <a href="index.html">← Back to Login</a>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

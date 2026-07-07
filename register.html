@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Hospital Registration</title>
+        <link rel="stylesheet" href="register.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="left">
+                <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1200">
+            </div>
+            <div class="right">
+                <div class="register-card">
+                    <h1>Create Account</h1>
+                    <input type="text" id="fullname" placeholder="Full Name">
+                    <input type="text" id="newUser" placeholder="Username">
+                    <input type="email" id="email" placeholder="Email Address">
+                    <input type="tel" id="mobile" placeholder="Mobile Number">
+                    <input type="date" id="dob">
+                    <select id="role">
+                        <option value="">Select Role</option>
+                        <option>Patient</option>
+                        <option>Doctor</option>
+                        <option>Nurse</option>
+                        <option>Receptionist</option>
+                        <option>Administrator</option>
+                    </select>
+                    <select id="gender">
+                        <option value="">Gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Other</option>
+                    </select>
+                    <input type="password" id="newPass" placeholder="Password">
+                    <div id="strength"></div>
+                    <input type="password" id="confirmPass" placeholder="Confirm Password">
+                    <div class="show-password">
+                        <label for="showPassword">
+                            <input type="checkbox" id="showPassword">
+                            Show Password
+                        </label>
+                    </div>
+                    <button> Register</button>
+                    <a href="index.html"> Already have an account? Login </a>
+                </div>
+            </div>
+        </div>
+        <script src="app.js"></script>
+    </body>
+</html>
